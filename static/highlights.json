@@ -1,5 +1,17 @@
 [
   {
+    "id": "FuPAPCXIAbc",
+    "videoId": "FuPAPCXIAbc",
+    "title": "Κ19 ΟΦΗ - Κ19 ΛΕΒΑΔΕΙΑΚΟΣ.  LIVE  29/11/2026",
+    "thumbnail": "https://i3.ytimg.com/vi/FuPAPCXIAbc/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "OFI CRETE FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-11-28T18:05:41+00:00"
+  },
+  {
     "id": "LikAGSJneEE",
     "videoId": "LikAGSJneEE",
     "title": "AEK F.C. - Pre Game AEK -  ΠΑΟΚ",
@@ -22,18 +34,6 @@
     "source": "news",
     "platform": "youtube",
     "pubDate": "2026-11-28T00:17:25+00:00"
-  },
-  {
-    "id": "aiuY0kCe5OY",
-    "videoId": "aiuY0kCe5OY",
-    "title": "Η Θεοφανία Παπαθωμά μιλά για την θεατρική παράσταση \"Σοφία Βέμπο – Η Μεγάλη Ελληνίδα\"",
-    "thumbnail": "https://i2.ytimg.com/vi/aiuY0kCe5OY/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "SKAI.gr",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-27T23:25:48+00:00"
   },
   {
     "id": "cUdPtHKoheI",
@@ -118,42 +118,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-27T10:33:51+00:00"
-  },
-  {
-    "id": "CxeLA6Syxx4",
-    "videoId": "CxeLA6Syxx4",
-    "title": "Μπασκόνια - Αναντολού Εφές: 86 - 81 (MD 14, 25/11/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/CxeLA6Syxx4/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-25T22:19:54+00:00"
-  },
-  {
-    "id": "uP2Th0maxVc",
-    "videoId": "uP2Th0maxVc",
-    "title": "Ρεάλ Μαδρίτης - Ζάλγκιρις Κάουνας: 108 - 93 (MD 14, 25/11/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/uP2Th0maxVc/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-25T22:16:42+00:00"
-  },
-  {
-    "id": "sZMgdnhid6I",
-    "videoId": "sZMgdnhid6I",
-    "title": "Ολυμπιακός - Χάποελ Τελ Αβίβ: 104 - 79 (MD 14, 25/11/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/sZMgdnhid6I/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-25T21:45:15+00:00"
   },
   {
     "id": "Yelyxu0Bcxc",
@@ -504,18 +468,6 @@
     "pubDate": "2026-11-15T07:26:10+00:00"
   },
   {
-    "id": "bZaUCBg2lok",
-    "videoId": "bZaUCBg2lok",
-    "title": "Τα στιγμιότυπα του ΠΑΟΚ-Παρτιζάν - PAOK TV",
-    "thumbnail": "https://i3.ytimg.com/vi/bZaUCBg2lok/hqdefault.jpg",
-    "teams": "ΠΑΟΚ vs Παρτιζάν",
-    "competition": "league",
-    "channel": "PAOK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-14T19:02:13+00:00"
-  },
-  {
     "id": "GvrbQXS35PY",
     "videoId": "GvrbQXS35PY",
     "title": "Inside the Build: Bridging the Future",
@@ -670,18 +622,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-03T20:25:30+00:00"
-  },
-  {
-    "id": "4-T_aHiRtus",
-    "videoId": "4-T_aHiRtus",
-    "title": "A night that sounded like Panathinaikos ☘️ - Aftermovie v AEK 01.11.2026",
-    "thumbnail": "https://i1.ytimg.com/vi/4-T_aHiRtus/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Panathinaikos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-02T16:35:00+00:00"
   },
   {
     "id": "OaAyySgRYKY",
