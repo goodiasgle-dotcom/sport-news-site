@@ -1,15 +1,111 @@
 [
   {
-    "id": "9uAGtVmddTg",
-    "videoId": "9uAGtVmddTg",
-    "title": "Το παρασκήνιο της συνάντησης Τασούλα - Ερντογάν | Σήμερα | 30/11/2026",
-    "thumbnail": "https://i2.ytimg.com/vi/9uAGtVmddTg/hqdefault.jpg",
-    "teams": "Το παρασκήνιο της συνάντησης Τασούλα vs Ερντογάν",
+    "id": "hRPJGYgpHqk",
+    "videoId": "hRPJGYgpHqk",
+    "title": "Τα bloopers του επεισοδίου | Τότε και Τώρα - Μυστικά",
+    "thumbnail": "https://i1.ytimg.com/vi/hRPJGYgpHqk/hqdefault.jpg",
+    "teams": "",
     "competition": "league",
     "channel": "SKAI.gr",
     "source": "broadcaster",
     "platform": "youtube",
-    "pubDate": "2026-11-30T07:55:04+00:00"
+    "pubDate": "2026-11-30T21:23:23+00:00"
+  },
+  {
+    "id": "T3vlxkPbSV4",
+    "videoId": "T3vlxkPbSV4",
+    "title": "Έπιασε η Σούλα τον Τάκη στα «πράσα»; | Τότε και Τώρα - Μυστικά",
+    "thumbnail": "https://i1.ytimg.com/vi/T3vlxkPbSV4/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T21:23:13+00:00"
+  },
+  {
+    "id": "288f3QOGOqw",
+    "videoId": "288f3QOGOqw",
+    "title": "Διαχρονική η ζήλεια και η παρακολούθηση του άντρα ή της γυναίκας | Τότε και Τώρα - Μυστικά",
+    "thumbnail": "https://i3.ytimg.com/vi/288f3QOGOqw/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "SKAI.gr",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T21:23:10+00:00"
+  },
+  {
+    "id": "uWsuTcVcpxo",
+    "videoId": "uWsuTcVcpxo",
+    "title": "Μάντσεστερ Γιουνάιτεντ - Μπρέντφορντ: Η 3D ανάλυση των γκολ των «μελισσών»",
+    "thumbnail": "https://i2.ytimg.com/vi/uWsuTcVcpxo/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T20:30:42+00:00"
+  },
+  {
+    "id": "bMxmVkZXduY",
+    "videoId": "bMxmVkZXduY",
+    "title": "Σαμαράς για Άρσεναλ - Σίτι: «Φοβερό παιχνίδι, το χάλασε η διαιτησία»",
+    "thumbnail": "https://i3.ytimg.com/vi/bMxmVkZXduY/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T20:24:00+00:00"
+  },
+  {
+    "id": "IlENk0cFF24",
+    "videoId": "IlENk0cFF24",
+    "title": "Το απίθανο γκολ «Ολίμπικο» του Μάντισον και ο Χατζηπαναγής που άνοιξε το δρόμο",
+    "thumbnail": "https://i2.ytimg.com/vi/IlENk0cFF24/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T19:32:33+00:00"
+  },
+  {
+    "id": "NvH1Gj5s5S8",
+    "videoId": "NvH1Gj5s5S8",
+    "title": "Η παρακάμερα του ΑΕΚ-ΠΑΟΚ - PAOK TV",
+    "thumbnail": "https://i3.ytimg.com/vi/NvH1Gj5s5S8/hqdefault.jpg",
+    "teams": "ΑΕΚ vs ΠΑΟΚ",
+    "competition": "league",
+    "channel": "PAOK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T18:17:47+00:00"
+  },
+  {
+    "id": "vaNt5xPi3Ng",
+    "videoId": "vaNt5xPi3Ng",
+    "title": "When it rains, it pours 🌧️ - Aftermovie v Atromitos 29.11.2026",
+    "thumbnail": "https://i3.ytimg.com/vi/vaNt5xPi3Ng/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Panathinaikos FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T17:32:39+00:00"
+  },
+  {
+    "id": "-Mg7uZzY2zg",
+    "videoId": "-Mg7uZzY2zg",
+    "title": "AEK – ΠΑΟΚ 3-2 | Highlights Super League 26/27 – MD12 | ΑΕΚ F.C.",
+    "thumbnail": "https://i2.ytimg.com/vi/-Mg7uZzY2zg/hqdefault.jpg",
+    "teams": "AEK vs ΠΑΟΚ",
+    "competition": "league",
+    "channel": "AEK FC",
+    "source": "club",
+    "platform": "youtube",
+    "pubDate": "2026-11-30T10:39:55+00:00"
   },
   {
     "id": "4_H1TOfEztg",
@@ -48,66 +144,6 @@
     "pubDate": "2026-11-29T22:30:38+00:00"
   },
   {
-    "id": "oSjdnuilnxI",
-    "videoId": "oSjdnuilnxI",
-    "title": "Ναϊμέχεν - Τβέντε: 0-1 (MD 14, 29/11/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/oSjdnuilnxI/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T21:43:29+00:00"
-  },
-  {
-    "id": "XpSKdBNEa5w",
-    "videoId": "XpSKdBNEa5w",
-    "title": "Άρης - Ολυμπιακός: 0-2 (MD 12, 29/11/2026)",
-    "thumbnail": "https://i1.ytimg.com/vi/XpSKdBNEa5w/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T21:11:25+00:00"
-  },
-  {
-    "id": "0qLt0RGX_cE",
-    "videoId": "0qLt0RGX_cE",
-    "title": "Ντόρτμουντ-Λεβερκούζεν: 1-2 (MD 12, 29/11/2026)",
-    "thumbnail": "https://i1.ytimg.com/vi/0qLt0RGX_cE/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T20:51:05+00:00"
-  },
-  {
-    "id": "S5ZZ_KYCPO0",
-    "videoId": "S5ZZ_KYCPO0",
-    "title": "Χόφενχαϊμ - Άουγκσμπουργκ: 0-4 (MD 14, 29/11/2026)",
-    "thumbnail": "https://i4.ytimg.com/vi/S5ZZ_KYCPO0/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T20:11:16+00:00"
-  },
-  {
-    "id": "e9x5cFVw7zY",
-    "videoId": "e9x5cFVw7zY",
-    "title": "Άρσεναλ - Μάντσεστερ Σίτι: 2-2 (MD 12, 29/11/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/e9x5cFVw7zY/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T19:44:06+00:00"
-  },
-  {
     "id": "LikAGSJneEE",
     "videoId": "LikAGSJneEE",
     "title": "AEK F.C. - Pre Game AEK -  ΠΑΟΚ",
@@ -118,54 +154,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-29T19:19:22+00:00"
-  },
-  {
-    "id": "LIUPFCl7W_A",
-    "videoId": "LIUPFCl7W_A",
-    "title": "Άρης - Ολυμπιακός 0-2: Τα γκολ της αναμέτρησης (video)",
-    "thumbnail": "https://i1.ytimg.com/vi/LIUPFCl7W_A/hqdefault.jpg",
-    "teams": "Άρης vs Ολυμπιακός",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T19:09:35+00:00"
-  },
-  {
-    "id": "3ed1Ed-IMB8",
-    "videoId": "3ed1Ed-IMB8",
-    "title": "🔴⚪ Φορτούνης δημιουργός, Ζότα εκτελεστής... ξανά!",
-    "thumbnail": "https://i4.ytimg.com/vi/3ed1Ed-IMB8/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T19:03:32+00:00"
-  },
-  {
-    "id": "6j7tda__3Po",
-    "videoId": "6j7tda__3Po",
-    "title": "Ατρόμητος – Παναθηναϊκός: 0-4 (MD 12, 29/11/2026)",
-    "thumbnail": "https://i3.ytimg.com/vi/6j7tda__3Po/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T18:10:42+00:00"
-  },
-  {
-    "id": "QoWpy03bjfs",
-    "videoId": "QoWpy03bjfs",
-    "title": "Τσβόλε - Άλκμααρ: 1-1 (MD 14, 29/11/2026)",
-    "thumbnail": "https://i2.ytimg.com/vi/QoWpy03bjfs/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-29T18:05:38+00:00"
   },
   {
     "id": "3IobB1qIWQc",
@@ -540,30 +528,6 @@
     "pubDate": "2026-11-15T18:41:28+00:00"
   },
   {
-    "id": "JHNTfgP-Lig",
-    "videoId": "JHNTfgP-Lig",
-    "title": "Η παρακάμερα του ΠΑΟΚ-Παρτιζάν - PAOK TV",
-    "thumbnail": "https://i3.ytimg.com/vi/JHNTfgP-Lig/hqdefault.jpg",
-    "teams": "ΠΑΟΚ vs Παρτιζάν",
-    "competition": "league",
-    "channel": "PAOK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-15T12:55:44+00:00"
-  },
-  {
-    "id": "68Drm2QWKK0",
-    "videoId": "68Drm2QWKK0",
-    "title": "Οι δηλώσεις του Αλέσιο Λίσι μετά το ΠΑΟΚ-Παρτιζάν - PAOK TV",
-    "thumbnail": "https://i3.ytimg.com/vi/68Drm2QWKK0/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "PAOK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-15T07:26:10+00:00"
-  },
-  {
     "id": "GvrbQXS35PY",
     "videoId": "GvrbQXS35PY",
     "title": "Inside the Build: Bridging the Future",
@@ -574,18 +538,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-12T09:21:07+00:00"
-  },
-  {
-    "id": "r9U5lJOqC48",
-    "videoId": "r9U5lJOqC48",
-    "title": "Η παρακάμερα του αγώνα ΑΕΚ-Ρεάλ Μαδρίτης για το Youth League | AEK F.C.",
-    "thumbnail": "https://i3.ytimg.com/vi/r9U5lJOqC48/hqdefault.jpg",
-    "teams": "Η παρακάμερα του  ΑΕΚ vs Ρεάλ Μαδρίτης για το Youth League",
-    "competition": "league",
-    "channel": "AEK FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-11T15:24:01+00:00"
   },
   {
     "id": "slAtbKc67u0",
@@ -730,17 +682,5 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-01T15:33:44+00:00"
-  },
-  {
-    "id": "LvI0Caz_UaA",
-    "videoId": "LvI0Caz_UaA",
-    "title": "VIP Tour ARIS FC TV",
-    "thumbnail": "https://i1.ytimg.com/vi/LvI0Caz_UaA/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Aris FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-10-31T13:49:47+00:00"
   }
 ]
