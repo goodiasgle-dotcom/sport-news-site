@@ -1,39 +1,63 @@
 [
   {
-    "id": "NeEymibOqTk",
-    "videoId": "NeEymibOqTk",
-    "title": "Υπόθεση Κολωνού: Η 12χρονη σε δομή στη Φλώρινα – Απομακρύνθηκε από τη θεία της | Live You |1/12/2026",
-    "thumbnail": "https://i3.ytimg.com/vi/NeEymibOqTk/hqdefault.jpg",
+    "id": "jfonEo8Y2yE",
+    "videoId": "jfonEo8Y2yE",
+    "title": "Χίος: Ήχησε το 112 – Πυρκαγιά στο Μελανιό και στις Τρύπες |Αταίριαστοι | 2/12/2026",
+    "thumbnail": "https://i3.ytimg.com/vi/jfonEo8Y2yE/hqdefault.jpg",
     "teams": "",
     "competition": "league",
     "channel": "SKAI.gr",
     "source": "broadcaster",
     "platform": "youtube",
-    "pubDate": "2026-12-01T10:43:31+00:00"
+    "pubDate": "2026-12-02T08:17:21+00:00"
   },
   {
-    "id": "sPew09h_24E",
-    "videoId": "sPew09h_24E",
-    "title": "Συνεχίζεται η έρευνα για την υπόθεση της 15χρονης στο Αγρίνιο - Τέσσερις προσωρινά κρατούμενοι",
-    "thumbnail": "https://i4.ytimg.com/vi/sPew09h_24E/hqdefault.jpg",
-    "teams": "",
+    "id": "silPgcjYIqw",
+    "videoId": "silPgcjYIqw",
+    "title": "Χιόνια στα ορεινά της Αττικής - Διακοπή της κυκλοφορίας στην Πάρνηθα | Αταίριαστοι | 02/12/2026",
+    "thumbnail": "https://i4.ytimg.com/vi/silPgcjYIqw/hqdefault.jpg",
+    "teams": "Χιόνια στα ορεινά της Αττικής vs Διακοπή της κυκλοφορίας στην Πάρνηθα",
     "competition": "league",
     "channel": "SKAI.gr",
     "source": "broadcaster",
     "platform": "youtube",
-    "pubDate": "2026-12-01T10:42:32+00:00"
+    "pubDate": "2026-12-02T08:10:49+00:00"
   },
   {
-    "id": "Z4AP3UniISo",
-    "videoId": "Z4AP3UniISo",
-    "title": "Συνελήφθη 62χρονος στην Καλλιθέα – Κατηγορείται για πράξεις σε βάρος 8χρονης | Live You | 1/12/2026",
-    "thumbnail": "https://i3.ytimg.com/vi/Z4AP3UniISo/hqdefault.jpg",
-    "teams": "",
+    "id": "eB3GWgjW7ow",
+    "videoId": "eB3GWgjW7ow",
+    "title": "Κατάληψη σε σχολείο στη Δάφνη - Έπεσε φεγγίτης την ώρα του μαθήματος | Σήμερα | 02/12/2026",
+    "thumbnail": "https://i2.ytimg.com/vi/eB3GWgjW7ow/hqdefault.jpg",
+    "teams": "Κατάληψη σε σχολείο στη Δάφνη vs Έπεσε φεγγίτης την ώρα του μαθήματος",
     "competition": "league",
     "channel": "SKAI.gr",
     "source": "broadcaster",
     "platform": "youtube",
-    "pubDate": "2026-12-01T10:05:26+00:00"
+    "pubDate": "2026-12-02T07:36:24+00:00"
+  },
+  {
+    "id": "boH9iWFuLSw",
+    "videoId": "boH9iWFuLSw",
+    "title": "Ίντερ - Τζένοα: 1-0 (Coppa Italia, 01/12/2026)",
+    "thumbnail": "https://i3.ytimg.com/vi/boH9iWFuLSw/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-01T22:35:43+00:00"
+  },
+  {
+    "id": "lpkE1r8UXkY",
+    "videoId": "lpkE1r8UXkY",
+    "title": "Κόβεντρι - Ίπσουιτς: 2-0 (MD 13, 01/12/2026)",
+    "thumbnail": "https://i1.ytimg.com/vi/lpkE1r8UXkY/hqdefault.jpg",
+    "teams": "",
+    "competition": "league",
+    "channel": "Novasports",
+    "source": "broadcaster",
+    "platform": "youtube",
+    "pubDate": "2026-12-01T22:12:20+00:00"
   },
   {
     "id": "w-Urd0qfypk",
@@ -118,18 +142,6 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-30T10:39:55+00:00"
-  },
-  {
-    "id": "4_H1TOfEztg",
-    "videoId": "4_H1TOfEztg",
-    "title": "Ολυμπιακός: Μία αγκαλιά από τον Ζότα στον Ιμανόλ Αλγκουαθίλ με πολύ μεγαλύτερη αξία από ένα γκολ",
-    "thumbnail": "https://i1.ytimg.com/vi/4_H1TOfEztg/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Novasports",
-    "source": "broadcaster",
-    "platform": "youtube",
-    "pubDate": "2026-11-30T07:15:27+00:00"
   },
   {
     "id": "FuPAPCXIAbc",
@@ -658,29 +670,5 @@
     "source": "club",
     "platform": "youtube",
     "pubDate": "2026-11-03T20:25:30+00:00"
-  },
-  {
-    "id": "OaAyySgRYKY",
-    "videoId": "OaAyySgRYKY",
-    "title": "Συνέντευξη Τύπου κ. Αλγουαθίλ (Κηφισιά - Ολυμπιακός)",
-    "thumbnail": "https://i4.ytimg.com/vi/OaAyySgRYKY/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-01T15:33:46+00:00"
-  },
-  {
-    "id": "JOxlM2VEa1U",
-    "videoId": "JOxlM2VEa1U",
-    "title": "Δηλώσεις Μουαντιλμαντζί (Κηφισιά - Ολυμπιακός) / Mouandilmadji's statements (Kifisia - Olympiacos)",
-    "thumbnail": "https://i3.ytimg.com/vi/JOxlM2VEa1U/hqdefault.jpg",
-    "teams": "",
-    "competition": "league",
-    "channel": "Olympiacos FC",
-    "source": "club",
-    "platform": "youtube",
-    "pubDate": "2026-11-01T15:33:44+00:00"
   }
 ]
